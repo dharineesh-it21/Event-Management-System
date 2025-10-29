@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms & Conditions — EventPlus</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    .logo-img {
+  height: 40px;   /* increase logo size */
+  width: auto;    /* keep aspect ratio */
+  object-fit: contain;
+  margin-top: -10px;  /* adjust vertically so navbar height stays same */
+  margin-bottom: -10px;
+}
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    /* Navbar shadow */
+    .navbar {
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Terms content card */
+    .content-section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      padding: 50px 30px;
+      max-width: 900px;
+      margin: 60px auto;
+    }
+
+    .content-section h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 25px;
+      color: #222;
+      text-align: center;
+    }
+
+    .content-section h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    .content-section p, .content-section li {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .content-section a {
+      color: #0d6efd;
+      text-decoration: none;
+    }
+
+    .content-section a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .footer {
+      background: #111;
+      color: #bbb;
+      padding: 50px 0 20px;
+    }
+    .footer h5 {
+      color: #fff;
+      margin-bottom: 15px;
+    }
+    .footer .footer-link {
+      color: #bbb;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+      transition: color 0.3s ease;
+    }
+    .footer .footer-link:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-light shadow-sm">
+  <div class="container-fluid">
+       <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+  <img src="images/logo-ep.jpg" alt="Logo" class="logo-img me-2">
+  EventPlus
+   </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link  " href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.jsp">About Us</a></li>
+         <li class="nav-item dropdown">
+           <a class="nav-link" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Services
+           </a>
+          <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+            <li><a class="dropdown-item" href="WeddingDecor.html">Wedding Decor</a></li>
+            <li><a class="dropdown-item" href="WeddingManagement.html">Wedding Management</a></li>
+            <li><a class="dropdown-item" href="ConferenceManagement.html">Conference Management</a></li>
+              <li><a class="dropdown-item" href="ProductLaunch.html">Product Launch</a></li>
+            <li><a class="dropdown-item" href="AwardCeremonies.html">Award Ceremonies</a></li>
+           <!-- <li><a class="dropdown-item" href="services.html#mice">MICE</a></li> -->
+            <li><a class="dropdown-item" href="VirtualEvent.html">Virtual Event</a></li>
+            <li><a class="dropdown-item" href="Exhibition.html">Exhibition & Trade Fair</a></li>
+            <li><a class="dropdown-item" href="ArtistManagement.html">Artist Management</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="UserDashboard.jsp">Bookings</a></li>
+        <li class="nav-item"><a class="nav-link" href="Contact.jsp">Contact Us</a></li>
+      </ul>
+    </div>
+
+<!-- Account Drop down -->
+<div class="dropdown ms-auto">
+  <a href="#" 
+     class="d-flex align-items-center text-decoration-none dropdown-toggle"
+     id="accountDropdown"
+     data-bs-toggle="dropdown"
+     aria-expanded="false">
+    <i class="bi bi-person-circle fs-4"></i>
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><a class="dropdown-item" href="login.html">Login</a></li>
+    <li><a class="dropdown-item d-none" href="#" id="logoutLink">Logout</a></li>
+  </ul>
+</div>
+
+
+  </div>
+</nav>
+
+<!-- Terms & Conditions Content -->
+<section class="content-section">
+  <h1>Terms and Conditions</h1>
+  <p>These Terms and Conditions govern your use of our platform. Please read them carefully.</p>
+
+  <h2>Agreement to Terms</h2>
+  <p>By using this website, you certify that you have read and reviewed this Agreement and that you agree to comply with its terms. If you do not want to be bound by the terms of this Agreement, you are advised to stop using the website accordingly. We only grant use and access of this website, its products, and its services to those who have accepted its terms.</p>
+
+  <h2>1. Eligibility</h2>
+  <p>You must be at least 18 (eighteen) years of age before you can use this website. By using this website, you warrant that you are at least 18 years of age and you may legally adhere to this Agreement. We assume no responsibility for liabilities related to age misrepresentation.</p>
+
+  <h2>2. User Responsibilities</h2>
+  <p>You are responsible for your account and activity on the platform. You agree to:</p>
+  <ul>
+    <li>Provide accurate and current information during registration.</li>
+    <li>Maintain the security of your account credentials.</li>
+    <li>Refrain from engaging in fraudulent or illegal activities.</li>
+  </ul>
+
+  <h2>3. Event Management</h2>
+  <p>Event organizers are responsible for the accuracy of event details. Participants are expected to follow the event guidelines and terms set by organizers.</p>
+
+  <h2>4. Payment and Refunds</h2>
+  <p>Payments made on the platform are non-refundable unless otherwise stated. Please review event-specific policies before making a payment.</p>
+
+  <h2>5. Intellectual Property</h2>
+  <p>All content on the platform, including text, images, and logos, is protected by intellectual property laws. You may not reproduce, distribute, or modify any content without permission.</p>
+
+  <h2>6. Termination of Use</h2>
+  <p>We reserve the right to terminate or suspend your account if you violate these terms or engage in harmful behavior.</p>
+
+  <h2>7. Changes to Terms</h2>
+  <p>These Terms and Conditions may be updated periodically. Continued use of the platform indicates your acceptance of the updated terms.</p>
+
+  <h2>8. Contact Us</h2>
+  <p>For any questions or concerns regarding these terms, please contact us at <a href="mailto:support@event-pulse.com">support@event-pulse.com</a>.</p>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Services</h5>
+        <ul class="list-unstyled">
+          <li><a class="footer-link" href="WeddingDecor.html">Wedding Decor</a></li>
+          <li><a class="footer-link" href="WeddingManagement.html">Wedding Management</a></li>
+          <li><a class="footer-link" href="Conferencemanagement.html">Conference Management</a></li>
+          <li><a class="footer-link" href="ProductLaunch.html">Product Launch</a></li>
+          <li><a class="footer-link" href="AwardCeremonies.html">Award Ceremonies</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Services</h5>
+        <ul class="list-unstyled">
+          <li><a class="footer-link" href="VirtualEvent.html">Virtual Event</a></li>
+          <li><a class="footer-link" href="Exhibition.html">Exhibition & Trade Fair</a></li>
+          <li><a class="footer-link" href="ArtistManagement.html">Artist Management</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Pages</h5>
+        <ul class="list-unstyled">
+          <li><a class="footer-link" href="aboutus.jsp">About</a></li>
+          <li><a class="footer-link" href="UserDashboard.jsp">Booking</a></li>
+          <li><a class="footer-link" href="Contact.jsp">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5>Company</h5>
+        <ul class="list-unstyled">
+          <li><a class="footer-link" href="termsandconditions.html">Terms & Conditions</a></li>
+          <li><a class="footer-link" href="privacypolicy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const logoutLink = document.getElementById("logoutLink");
+
+    if (localStorage.getItem("loggedIn") === "true") {
+      logoutLink.classList.remove("d-none");
+    }
+
+    logoutLink.addEventListener("click", function () {
+      localStorage.removeItem("loggedIn");
+      window.location.href = "index.html";
+    });
+  });
+</script>
+
+</body>
+</html>

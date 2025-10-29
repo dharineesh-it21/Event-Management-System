@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Booking</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style> 
+  body{
+    background: url(images/booking_bg.jpg) no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* keep navbar + content stacked */
+    }
+    
+    .booking-form {
+  background: rgba(255, 255, 255, 0.9); /* semi-transparent white */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  padding: 40px;
+}
+
+  </style>
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <h1 class="mb-4 text-center" style="color: white;">Book Your Event</h1>
+
+    <form class="booking-form" action="booking" method="post">
+  <!-- Event Name -->
+  <div class="mb-3">
+    <label class="form-label">Event Name</label>
+    <input type="text" id="eventName" name="eventName" class="form-control" readonly>
+  </div>
+
+  <!-- Your Name -->
+  <div class="mb-3">
+    <label class="form-label">Your Name</label>
+    <input type="text" name="name" class="form-control" required>
+  </div>
+
+  <!-- Phone Number -->
+  <div class="mb-3">
+    <label class="form-label">Phone Number</label>
+    <input type="tel" name="phone" class="form-control" required>
+  </div>
+
+  <!-- Email -->
+  <div class="mb-3">
+    <label class="form-label">Email</label>
+    <input type="email" name="email" class="form-control" required>
+  </div>
+
+  <!-- Booking Date -->
+  <div class="mb-3">
+    <label class="form-label">Booking Date</label>
+    <input type="date" name="date" class="form-control" required>
+  </div>
+  
+  <div class="mb-3">
+    <label class="form-label">Ending Date</label>
+    <input type="date" name="end" class="form-control" required>
+  </div>
+  
+  <!-- Number of Members -->
+  <div class="mb-3">
+    <label class="form-label">Number of Members</label>
+    <input type="number" id="members" name="members" class="form-control" min="1" value="100" required>
+  </div>
+
+  <!-- Amount (read-only) -->
+  <div class="mb-3">
+    <label class="form-label">Amount to Pay</label>
+    <input type="text" id="amount" name="amount" class="form-control" readonly>
+  </div>
+
+  <button type="submit" class="btn btn-success w-100">Confirm Booking</button>
+</form>
+  </div>
+
+  <script>
+    // Prices per 100 members for different events
+    const eventPrices = {
+        "Wedding Management": 150000,
+        "Wedding Ceremony": 100000,
+        "Product Launch": 80000,
+        "Award Ceremonies": 120000,
+        "Conference Management": 90000,
+        "Exhibition TradeFair": 200000,
+        "Virtual Event": 80000
+    };
+
+    // Read event name from URL
+    const params = new URLSearchParams(window.location.search);
+    const eventName = params.get('event') || 'Not specified';
+    document.getElementById('eventName').value = eventName;
+
+    const membersInput = document.getElementById('members');
+    const amountInput = document.getElementById('amount');
+    const startDateInput = document.querySelector('input[name="date"]');
+    const endDateInput = document.querySelector('input[name="end"]');
+
+    function updateAmount() {
+        const members = parseInt(membersInput.value) || 0;
+        const basePrice = eventPrices[eventName] || 0;
+        const pricePerMember = basePrice / 100;
+
+        // Calculate number of days (inclusive)
+        let days = 1;
+        if (startDateInput.value && endDateInput.value) {
+            const startDate = new Date(startDateInput.value);
+            const endDate = new Date(endDateInput.value);
+            const diffTime = endDate - startDate;
+            days = Math.floor(diffTime / (1000 * 60 * 60 * 24)) + 1; // inclusive days
+            if (days < 1) days = 1; // minimum 1 day
+        }
+
+        const total = members * pricePerMember * days;
+        amountInput.value = "₹" + total.toLocaleString();
+    }
+
+    // Update amount when members or dates change
+    membersInput.addEventListener('input', updateAmount);
+    startDateInput.addEventListener('change', updateAmount);
+    endDateInput.addEventListener('change', updateAmount);
+
+    // Initial amount calculation
+    updateAmount();
+</script>
+  
+
+
+
+</body>
+</html>
